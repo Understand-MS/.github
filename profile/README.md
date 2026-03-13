@@ -32,7 +32,7 @@ The architecture is **scalable, maintainable, and cloud-ready**, with each servi
 
 ```mermaid
 flowchart TD
-    UserClient[User Client\n(Mobile/Web)] -->|HTTP/HTTPS| APIService[API Service\nFastAPI + Uvicorn]
+    UserClient[User Client] -->|HTTP/HTTPS| APIService[API Service\nFastAPI + Uvicorn]
     APIService -->|Internal API call| RAGService[RAG Service\nLLM + Vector DB]
     APIService --> Azure[Azure Container Apps Environment]
     RAGService --> Azure
